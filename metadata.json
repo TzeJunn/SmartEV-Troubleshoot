@@ -1,0 +1,6 @@
+{
+  "name": "Rexharge EV Diagnostic",
+  "description": "Smart photo request flow for EV charger troubleshooting using computer vision diagnostics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
